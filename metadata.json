@@ -1,0 +1,6 @@
+{
+  "name": "Crown & Hearth",
+  "description": "A realistic medieval open-world survival, homesteading, crafting, feudal diplomacy, dynasty, and multiplayer co-op 3D game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
